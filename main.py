@@ -41,7 +41,7 @@ GPS_MAP = {
 }
 PLATE_TYPE = 'H'
 GPS_VENDOR = 'dtc'
-TIME_OFFSET_HOURS = 7  # DTC sends UTC → convert to Bangkok time
+TIME_OFFSET_HOURS = 0  # DTC sends UTC → convert to Bangkok time
 TIMEOUT = 15
 
 
