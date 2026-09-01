@@ -12,7 +12,7 @@ log = logging.getLogger(__name__)
 
 # ── Config ────────────────────────────────────────────────────────────
 DTC_API_URL = 'https://gps.dtc.co.th:8099/getRealtimeData'
-BACKEND_URL = 'https://backend-tdm-qa.onrender.com/gpsdata'
+BACKEND_URL = 'https://backend-tdm.onrender.com/gpsdata'
 
 GPS_MAP = {
     'c01000850100000153': '71-0161',

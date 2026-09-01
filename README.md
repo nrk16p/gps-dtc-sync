@@ -7,7 +7,7 @@
 1. `POST https://gps.dtc.co.th:8099/getRealtimeData` พร้อม `api_token_key` และ `gps_list` (24 gps_id ที่ fix ไว้ใน `GPS_MAP` ใน main.py)
 2. Map แต่ละ record กลับเป็นทะเบียนรถผ่าน `GPS_MAP` (gps_id → plate) — ไม่ใช้ `truck_name` จาก DTC เพราะ format ทะเบียนไม่ตรงกับฝูงรถจริง
 3. แปลงเวลาจาก UTC เป็นเวลาไทย (+7 ชั่วโมง)
-4. POST เข้า `https://backend-tdm-qa.onrender.com/gpsdata` (`gps_vendor: "dtc"`, `plate_type: "H"`)
+4. POST เข้า `https://backend-tdm.onrender.com/gpsdata` (`gps_vendor: "dtc"`, `plate_type: "H"`)
 
 ## Run local
 
