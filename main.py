@@ -68,6 +68,14 @@ def _to_bkk(dt_str) -> str:
     return str(dt_str)
 
 
+def _speed_kmh(v):
+    """speed → int km/h; ค่าว่าง/อ่านไม่ได้ → None (ไม่ทำให้ทั้งรอบพัง)"""
+    try:
+        return int(round(float(v)))
+    except (TypeError, ValueError):
+        return None
+
+
 def build_payload(records: list, gps_map: dict) -> list:
     payload = []
     seen = set()
@@ -91,6 +99,7 @@ def build_payload(records: list, gps_map: dict) -> list:
             'current_latlng': f'{lat},{lon}' if lat is not None and lon is not None else '',
             'gps_updated_at': _to_bkk(r.get('time')),
             'status'        : 'หยุด' if speed == 0 else 'วิ่ง',
+            'speed'         : _speed_kmh(r.get('gps_speed')),       # km/h
         })
 
     missing = set(gps_map.keys()) - seen
